@@ -1,0 +1,5 @@
+flask
+cryptography
+bcrypt
+scapy
+requests

@@ -1,0 +1,12 @@
+{
+    "authorized_ports": {
+        "5000": "AegisLock Main Dashboard",
+        "22": "Secure SSH Management",
+        "443": "HTTPS Secure Web"
+    },
+    "rogue_ports": {
+        "8000": "Insecure Instagram Clone (Module A)",
+        "23": "Telnet - Cleartext Vulnerability",
+        "21": "FTP - Insecure File Transfer"
+    }
+}
